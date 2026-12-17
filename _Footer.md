@@ -1,0 +1,1 @@
+iTERMiNAL (`v7.0.4` / `main`) · [README](https://github.com/JUPiTER-JVCK/iTERMiNAL#readme) · [Releases](https://github.com/JUPiTER-JVCK/iTERMiNAL/releases) · [Issues](https://github.com/JUPiTER-JVCK/iTERMiNAL/issues) · [MIT License](https://github.com/JUPiTER-JVCK/iTERMiNAL/blob/main/LICENSE)
